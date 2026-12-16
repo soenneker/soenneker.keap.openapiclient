@@ -49661,8 +49661,8 @@
           "country": {
             "type": "string",
             "description": "Deprecated. The long-name descriptive version of the Country Code. Please use \u0027country_code\u0027 for POST/PATCH operations. Maximum length is 100 characters.",
-            "example": "United States of America",
-            "deprecated": true
+            "deprecated": true,
+            "example": "United States of America"
           },
           "line1": {
             "type": "string",
@@ -49682,8 +49682,8 @@
           "region": {
             "type": "string",
             "description": "The long-name descriptive version of the Region Code. Please use \u0027region_code\u0027 for POST/PATCH operations. Maximum length is 50 characters.",
-            "example": "Arizona",
-            "deprecated": true
+            "deprecated": true,
+            "example": "Arizona"
           },
           "field": {
             "$ref": "#/components/schemas/AddressField"
@@ -55778,14 +55778,14 @@
           "local_url_code": {
             "type": "string",
             "description": "URL code for tracking. Deprecated: use \u0027code\u0027 instead.",
-            "example": "fP100",
-            "deprecated": true
+            "deprecated": true,
+            "example": "fP100"
           },
           "redirect_url": {
             "type": "string",
             "description": "Destination URL. This field is deprecated. Use \u0027website_address\u0027 instead.",
-            "example": "https://thryv.com/fitness",
-            "deprecated": true
+            "deprecated": true,
+            "example": "https://thryv.com/fitness"
           },
           "website_address": {
             "type": "string",
@@ -55911,8 +55911,8 @@
           "percentage": {
             "type": "string",
             "description": "Level 1 percentage to be paid for commission (0-100). This will be set for the Sale. This is deprecated for \u0060level_1\u0060",
-            "example": 10.5,
-            "deprecated": true
+            "deprecated": true,
+            "example": 10.5
           },
           "unused": {
             "description": "Payout rules for any unused commissions.",
@@ -55921,8 +55921,8 @@
           "dollar_amount": {
             "type": "string",
             "description": "Level 1 fixed dollar amount to be paid for commission. This will be set for the Sale. This is deprecated for \u0060level_1\u0060",
-            "example": 25.0,
-            "deprecated": true
+            "deprecated": true,
+            "example": 25.0
           },
           "level_1": {
             "description": "Payout rules for Level 1 recipients of the commission.",
@@ -56291,8 +56291,8 @@
           "percentage": {
             "type": "string",
             "description": "Level 1 percentage to be paid for commission (0-100). This will be set for the Sale. This is deprecated for \u0060level_1\u0060",
-            "example": 10.5,
-            "deprecated": true
+            "deprecated": true,
+            "example": 10.5
           },
           "unused": {
             "description": "Payout rules for any unused commissions.",
@@ -56301,8 +56301,8 @@
           "dollar_amount": {
             "type": "string",
             "description": "Level 1 fixed dollar amount to be paid for commission. This will be set for the Sale. This is deprecated for \u0060level_1\u0060",
-            "example": 25.0,
-            "deprecated": true
+            "deprecated": true,
+            "example": 25.0
           },
           "level_1": {
             "description": "Payout rules for Level 1 recipients of the commission.",
@@ -56328,8 +56328,8 @@
           "percentage": {
             "type": "string",
             "description": "Level 1 percentage to be paid for commission (0-100). This will be set for the Sale. This is deprecated for \u0060level_1\u0060",
-            "example": 10.5,
-            "deprecated": true
+            "deprecated": true,
+            "example": 10.5
           },
           "unused": {
             "description": "Payout rules for any unused commissions.",
@@ -56338,8 +56338,8 @@
           "dollar_amount": {
             "type": "string",
             "description": "Level 1 fixed dollar amount to be paid for commission. This will be set for the Sale. This is deprecated for \u0060level_1\u0060",
-            "example": 25.0,
-            "deprecated": true
+            "deprecated": true,
+            "example": 25.0
           },
           "level_1": {
             "description": "Payout rules for Level 1 recipients of the commission.",
@@ -58849,8 +58849,8 @@
           "percentage": {
             "type": "string",
             "description": "Level 1 percentage to be paid for commission (0-100). This will be set for the Sale. This is deprecated for \u0060level_1\u0060",
-            "example": 10.5,
-            "deprecated": true
+            "deprecated": true,
+            "example": 10.5
           },
           "unused": {
             "description": "Payout rules for any unused commissions.",
@@ -58859,8 +58859,8 @@
           "dollar_amount": {
             "type": "string",
             "description": "Level 1 fixed dollar amount to be paid for commission. This will be set for the Sale. This is deprecated for \u0060level_1\u0060",
-            "example": 25.0,
-            "deprecated": true
+            "deprecated": true,
+            "example": 25.0
           },
           "level_1": {
             "description": "Payout rules for Level 1 recipients of the commission.",
@@ -58943,8 +58943,8 @@
           "percentage": {
             "type": "string",
             "description": "Level 1 percentage to be paid for commission (0-100). This will be set for the Sale. This is deprecated for \u0060level_1\u0060",
-            "example": 10.5,
-            "deprecated": true
+            "deprecated": true,
+            "example": 10.5
           },
           "unused": {
             "description": "Payout rules for any unused commissions.",
@@ -58953,8 +58953,8 @@
           "dollar_amount": {
             "type": "string",
             "description": "Level 1 fixed dollar amount to be paid for commission. This will be set for the Sale. This is deprecated for \u0060level_1\u0060",
-            "example": 25.0,
-            "deprecated": true
+            "deprecated": true,
+            "example": 25.0
           },
           "level_1": {
             "description": "Payout rules for Level 1 recipients of the commission.",
@@ -58980,8 +58980,8 @@
           "percentage": {
             "type": "string",
             "description": "Level 1 percentage to be paid for commission (0-100). This will be set for the Sale. This is deprecated for \u0060level_1\u0060",
-            "example": 10.5,
-            "deprecated": true
+            "deprecated": true,
+            "example": 10.5
           },
           "unused": {
             "description": "Payout rules for any unused commissions.",
@@ -58990,8 +58990,8 @@
           "dollar_amount": {
             "type": "string",
             "description": "Level 1 fixed dollar amount to be paid for commission. This will be set for the Sale. This is deprecated for \u0060level_1\u0060",
-            "example": 25.0,
-            "deprecated": true
+            "deprecated": true,
+            "example": 25.0
           },
           "level_1": {
             "description": "Payout rules for Level 1 recipients of the commission.",
