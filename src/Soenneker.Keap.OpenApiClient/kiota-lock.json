@@ -2,7 +2,7 @@
   "descriptionHash": "34223F64C3BEB05D717636E297EB8EBAA53FF92A8A35A9355CF7F9974DB3232D40E343F653BD1C356076898D0148521037800202202C667AEE2B773450AC0468",
   "descriptionLocation": "../../openapi.fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "KeapOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.Keap.OpenApiClient",
